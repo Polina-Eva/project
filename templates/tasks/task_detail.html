@@ -1,0 +1,17 @@
+{% extends "base.html" %}{% block title %}{{ task.title }}{% endblock %}
+{% block content %}
+<div class="card mb-4"><div class="card-body">
+<div class="d-flex justify-content-between"><h1 class="h3">{{ task.title }}</h1><span class="badge text-bg-secondary">{{ task.get_status_display }}</span></div>
+<p>{{ task.description|linebreaks }}</p><p>Пріоритет: <strong>{{ task.get_priority_display }}</strong></p>
+<p>Термін: {{ task.due_date|date:"d.m.Y"|default:"Не вказано" }}</p><p class="text-muted">Автор: {{ task.owner.username }}</p>
+{% if user == task.owner or user.is_staff %}
+<a class="btn btn-outline-primary" href="{% url 'task-update' task.pk %}">Редагувати</a>
+<a class="btn btn-outline-danger" href="{% url 'task-delete' task.pk %}">Видалити</a>
+{% endif %}
+<a class="btn btn-secondary" href="{% url 'task-list' %}">До списку</a>
+</div></div>
+<h2 class="h4">Коментарі</h2>
+{% for comment in task.comments.all %}<div class="card mb-2"><div class="card-body"><strong>{{ comment.author.username }}</strong> <small class="text-muted">{{ comment.created_at|date:"d.m.Y H:i" }}</small><p class="mb-0">{{ comment.body|linebreaksbr }}</p></div></div>
+{% empty %}<p class="text-muted">Коментарів поки немає.</p>{% endfor %}
+<div class="card mt-3"><div class="card-body"><h3 class="h5">Додати коментар</h3><form method="post" action="{% url 'comment-create' task.pk %}">{% csrf_token %}{{ comment_form.as_p }}<button class="btn btn-primary">Надіслати</button></form></div></div>
+{% endblock %}

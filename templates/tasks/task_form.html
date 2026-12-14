@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block title %}Завдання{% endblock %}
+{% block content %}<div class="card"><div class="card-body"><h1 class="h3">{% if object %}Редагувати завдання{% else %}Нове завдання{% endif %}</h1>
+<form method="post">{% csrf_token %}{{ form.as_p }}<button class="btn btn-primary">Зберегти</button> <a class="btn btn-secondary" href="{% url 'task-list' %}">Скасувати</a></form>
+</div></div>{% endblock %}
