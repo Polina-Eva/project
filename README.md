@@ -1,37 +1,12 @@
-# Task Tracker
+головна сторінка сайту
+<img width="2554" height="1271" alt="image" src="https://github.com/user-attachments/assets/de5229d7-2827-4964-b838-cb1a5cd95cb0" />
 
-Повноцінний навчальний Django-проєкт для керування завданнями.
+Панель завдання
+<img width="2543" height="1024" alt="image" src="https://github.com/user-attachments/assets/47a41c4f-ca95-4102-baaa-b2b019e8f68f" />
 
-## Можливості
-- Реєстрація, вхід і вихід користувачів.
-- Створення, перегляд, редагування та видалення завдань.
-- Статуси: очікує, у процесі, виконано.
-- Пріоритети: низький, середній, високий.
-- Дата виконання.
-- Фільтрація за статусом, пріоритетом і терміном.
-- Коментарі до завдань.
-- Дозвіл редагувати/видаляти завдання лише автору (або адміністратору).
-- Django Admin.
+вхід в аккаунт
+<img width="636" height="500" alt="image" src="https://github.com/user-attachments/assets/0d9c1d54-78e5-4bad-aada-461c272c765a" />
 
-## Запуск локально
-1. Встановіть Python 3.10 або новіший.
-2. Створіть віртуальне середовище:
-   - Windows: `py -m venv .venv`
-   - macOS/Linux: `python3 -m venv .venv`
-3. Активуйте його:
-   - Windows PowerShell: `.venv\Scripts\Activate.ps1`
-   - Windows CMD: `.venv\Scripts\activate.bat`
-   - macOS/Linux: `source .venv/bin/activate`
-4. Встановіть залежності: `pip install -r requirements.txt`
-5. Створіть таблиці: `python manage.py migrate`
-6. (За бажанням) створіть адміністратора: `python manage.py createsuperuser`
-7. Запустіть сервер: `python manage.py runserver`
-8. Відкрийте `http://127.0.0.1:8000/`
+рєєстрація
+<img width="584" height="731" alt="image" src="https://github.com/user-attachments/assets/fff667f5-8e76-465c-84a8-5e5155542373" />
 
-## Перевірка
-- Головна сторінка зі списком: `/`
-- Реєстрація: `/accounts/signup/`
-- Вхід: `/accounts/login/`
-- Адмін-панель: `/admin/`
-
-SQLite використовується для локальної розробки. Для продакшну потрібно окремо налаштувати PostgreSQL, змінні середовища, HTTPS та безпечний SECRET_KEY.
