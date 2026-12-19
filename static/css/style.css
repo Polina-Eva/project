@@ -1,0 +1,297 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f5f5fb;
+    color: #25243a;
+}
+
+/* MAIN LAYOUT */
+
+.app {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background: #211d3b;
+    color: white;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 65px;
+}
+
+.logo span {
+    color: #a995ff;
+    margin-right: 8px;
+}
+
+.menu-title {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #9690b4;
+    margin-bottom: 18px;
+}
+
+.nav-link {
+    display: block;
+    padding: 14px;
+    color: #c5c1da;
+    text-decoration: none;
+    border-radius: 12px;
+    transition: 0.25s;
+    font-size: 14px;
+}
+
+.nav-link span {
+    margin-right: 10px;
+}
+
+.nav-link:hover {
+    background: #7660d9;
+    color: white;
+}
+
+.sidebar-user {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-top: 1px solid #403b5b;
+    padding-top: 22px;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    background: #a995ff;
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+}
+
+.sidebar-user strong,
+.sidebar-user small {
+    display: block;
+}
+
+.sidebar-user strong {
+    font-size: 13px;
+}
+
+.sidebar-user small {
+    color: #aaa5c4;
+    margin-top: 4px;
+    font-size: 11px;
+}
+
+/* MAIN CONTENT */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.topbar {
+    min-height: 105px;
+    padding: 25px 45px;
+    background: white;
+    border-bottom: 1px solid #ecebf3;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.welcome {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #9588ce;
+    font-weight: 700;
+}
+
+.topbar h2 {
+    margin-top: 7px;
+    font-size: 22px;
+}
+
+.top-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* BUTTONS */
+
+.add-button {
+    text-decoration: none;
+    color: white;
+    background: #7660d9;
+    padding: 12px 19px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.2s;
+    border: none;
+}
+
+.add-button:hover {
+    background: #5e49bd;
+    transform: translateY(-2px);
+    color: white;
+}
+
+.logout-button {
+    text-decoration: none;
+    color: #7162bc;
+    background: #f1efff;
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.logout-button:hover {
+    background: #ded8ff;
+}
+
+/* PAGE */
+
+.page-content {
+    padding: 40px 45px;
+}
+
+/* CARDS */
+
+.card,
+.task-card {
+    background: white;
+    border: 1px solid #eeedf5;
+    border-radius: 17px;
+    padding: 22px;
+    margin-bottom: 17px;
+    box-shadow: 0 5px 20px rgba(45, 36, 90, 0.04);
+    transition: 0.25s;
+}
+
+.card:hover,
+.task-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(45, 36, 90, 0.08);
+}
+
+/* FORMS */
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #e6e3f0;
+    border-radius: 10px;
+    background: white;
+    font-family: inherit;
+    font-size: 14px;
+    margin-top: 7px;
+    margin-bottom: 16px;
+    outline: none;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #8874e7;
+    box-shadow: 0 0 0 3px #8874e720;
+}
+
+label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* ALERTS */
+
+.alert {
+    padding: 15px 20px;
+    border-radius: 12px;
+    background: #eeebff;
+    color: #5846a0;
+    margin-bottom: 20px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 750px) {
+
+    .sidebar {
+        width: 75px;
+        padding: 20px 10px;
+    }
+
+    .logo {
+        font-size: 0;
+        text-align: center;
+    }
+
+    .logo span {
+        font-size: 25px;
+        margin: 0;
+    }
+
+    .menu-title {
+        display: none;
+    }
+
+    .nav-link {
+        text-align: center;
+        font-size: 0;
+    }
+
+    .nav-link span {
+        font-size: 20px;
+        margin: 0;
+    }
+
+    .sidebar-user div:not(.avatar) {
+        display: none;
+    }
+
+    .topbar {
+        padding: 20px;
+        flex-wrap: wrap;
+    }
+
+    .topbar h2 {
+        font-size: 18px;
+    }
+
+    .top-actions {
+        flex-wrap: wrap;
+    }
+
+    .page-content {
+        padding: 20px;
+    }
+}
